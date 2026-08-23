@@ -1,0 +1,409 @@
+<title>Told &amp; Traced</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
+
+  <style>
+    :root {
+      --oxblood: #6E2639;
+    --inkgreen: #2F4739;
+    --paper: #F7F3EC;
+          --ink: #1C1A17;
+
+    --ground: var(--paper);
+    --text: var(--ink);
+    --accent: var(--oxblood);
+    --second: var(--inkgreen);
+    --rule: rgba(28, 26, 23, 0.18);
+    --rule-soft: rgba(28, 26, 23, 0.10);
+    --muted: rgba(28, 26, 23, 0.62);
+    --plate: rgba(110, 38, 57, 0.045);
+    --mark-body: var(--oxblood);
+    --mark-pane: var(--paper);
+    --focus: var(--oxblood);
+}
+
+  @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+      --ground: #14120F;
+      --text: #EDE7DC;
+              --accent: #C4808F;
+              --second: #8FAF9B;
+      --rule: rgba(237, 231, 220, 0.20);
+      --rule-soft: rgba(237, 231, 220, 0.11);
+      --muted: rgba(237, 231, 220, 0.60);
+      --plate: rgba(196, 128, 143, 0.07);
+      --mark-body: #8A3149;
+      --mark-pane: #F7F3EC;
+              --focus: #C4808F;
+        }
+          }
+
+  :root[data-theme="dark"] {
+    --ground: #14120F;
+    --text: #EDE7DC;
+          --accent: #C4808F;
+          --second: #8FAF9B;
+    --rule: rgba(237, 231, 220, 0.20);
+    --rule-soft: rgba(237, 231, 220, 0.11);
+    --muted: rgba(237, 231, 220, 0.60);
+    --plate: rgba(196, 128, 143, 0.07);
+    --mark-body: #8A3149;
+    --mark-pane: #F7F3EC;
+          --focus: #C4808F;
+      }
+
+  * { box-sizing: border-box; }
+
+  body {
+        background: var(--ground);
+    color: var(--text);
+    font-family: "EB Garamond", Garamond, Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.55;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+}
+
+  .sheet {
+        max-width: 30rem;
+    margin: 0 auto;
+    padding: 4rem 1.75rem 3.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.75rem;
+}
+
+  a { color: inherit; }
+
+  a:focus-visible,
+      summary:focus-visible {
+        outline: 2px solid var(--focus);
+    outline-offset: 3px;
+}
+
+  /* ---- masthead ---- */
+
+  .masthead {
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+    text-align: center;
+  }
+
+  .mark { width: 74px; height: auto; display: block; }
+
+  .pane-lit { animation: lamp 9s ease-in-out infinite; transform-origin: center; }
+
+  @keyframes lamp {
+        0%, 100% { opacity: 1; }
+    50%      { opacity: 0.74; }
+}
+
+  @media (prefers-reduced-motion: reduce) {
+        .pane-lit { animation: none; }
+}
+
+  .wordmark {
+    font-size: 1.9rem;
+    letter-spacing: 0.22em;
+    text-indent: 0.22em;
+    line-height: 1.1;
+    margin: 0;
+    font-weight: 400;
+    text-wrap: balance;
+}
+
+  .strapline {
+        font-style: italic;
+    color: var(--accent);
+    font-size: 1.05rem;
+    margin: 0;
+}
+
+  .standfirst {
+        margin: 0;
+    color: var(--muted);
+    font-size: 1rem;
+    max-width: 24rem;
+}
+
+  /* ---- rules ---- */
+
+  .rule {
+        border: 0;
+    border-top: 1px solid var(--rule-soft);
+    margin: 0;
+  }
+
+  /* ---- the offer plate ---- */
+
+  .plate {
+        border: 1px solid var(--rule);
+    background: var(--plate);
+    padding: 1.75rem 1.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .eyebrow {
+        font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0;
+}
+
+  .plate-head {
+        display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 0;
+}
+
+  .plate-name {
+        font-size: 1.45rem;
+    margin: 0;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+}
+
+  .price {
+        font-size: 1.45rem;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+  .plate p { margin: 0; }
+
+  .plate-note {
+        font-size: 0.92rem;
+    color: var(--muted);
+    font-style: italic;
+}
+
+  .buy {
+        display: block;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    padding: 0.7rem 1rem;
+    letter-spacing: 0.14em;
+    text-indent: 0.14em;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    transition: background-color 160ms ease, color 160ms ease;
+}
+
+  .buy:hover {
+        background: var(--accent);
+    color: var(--ground);
+}
+
+  /* ---- marks list ---- */
+
+  .marks {
+        display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin: 0;
+    padding: 0;
+}
+
+  .marks div { display: flex; gap: 0.85rem; align-items: baseline; }
+
+  .marks dt {
+        color: var(--second);
+    font-style: italic;
+    flex: 0 0 5.5rem;
+  }
+
+  .marks dd { margin: 0; font-size: 0.98rem; }
+
+  /* ---- quiet links ---- */
+
+  .elsewhere {
+        display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  .elsewhere a {
+        text-decoration: none;
+    border-bottom: 1px solid var(--rule-soft);
+    padding-bottom: 0.65rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    transition: border-color 160ms ease;
+  }
+
+  .elsewhere a:hover { border-bottom-color: var(--accent); }
+
+  .elsewhere .where { color: var(--muted); font-size: 0.9rem; font-style: italic; }
+
+  /* ---- privacy ---- */
+
+  details {
+        border-top: 1px solid var(--rule-soft);
+    padding-top: 1.25rem;
+}
+
+  summary {
+        cursor: pointer;
+    list-style: none;
+    color: var(--muted);
+    font-size: 0.86rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+  summary::-webkit-details-marker { display: none; }
+
+      summary::after { content: " +"; }
+
+      details[open] summary::after { content: " -"; }
+
+      .notice {
+        font-size: 0.92rem;
+    color: var(--muted);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1.25rem;
+  }
+
+  .notice h3 {
+        font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text);
+    margin: 0.5rem 0 0;
+    letter-spacing: 0.02em;
+}
+
+  .notice p, .notice ul { margin: 0; }
+
+  .notice ul { padding-left: 1.1rem; }
+
+  .notice li { margin-bottom: 0.3rem; }
+
+  /* ---- colophon ---- */
+
+  .colophon {
+        text-align: center;
+    font-size: 0.82rem;
+    color: var(--muted);
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+  .colophon a { text-decoration: none; border-bottom: 1px solid var(--rule-soft); }
+</style>
+
+  <div class="sheet">
+
+    <header class="masthead">
+      <svg class="mark" viewBox="0 0 80 112" role="img" aria-label="The Told &amp; Traced window mark">
+        <path d="M8 100 L8 40 A32 32 0 0 1 72 40 L72 100 Z" fill="var(--mark-body)"></path>
+        <rect class="pane-lit" x="43" y="61" width="26" height="36" fill="var(--mark-pane)"></rect>
+        <path d="M40 12 L40 100" stroke="var(--mark-pane)" stroke-width="4" fill="none"></path>
+        <path d="M8 58 L72 58" stroke="var(--mark-pane)" stroke-width="4" fill="none"></path>
+        <path d="M0 108 L80 108" stroke="var(--mark-body)" stroke-width="1.5" fill="none"></path>
+      </svg>
+
+      <h1 class="wordmark">TOLD &amp; TRACED</h1>
+      <p class="strapline">for the ones who come looking.</p>
+    <p class="standfirst">Family history researched and written in Belfast — the records, and the voices, kept together.</p>
+    </header>
+
+    <hr class="rule">
+
+    <section class="plate">
+      <p class="eyebrow">Start here</p>
+      <div class="plate-head">
+        <h2 class="plate-name">The Health-Check</h2>
+        <span class="price">£75</span>
+      </div>
+      <p>A verified read of your family tree by a Belfast researcher: what's proven, what's probable, and which record would settle each gap.</p>
+      <p class="plate-note">The price is the full price. There is nothing more to pay.</p>
+      <a class="buy" href="https://buy.stripe.com/3cIaEXdHK0cOgrD0OD8AE00">Book a Health-Check</a>
+    </section>
+
+    <section>
+      <p class="eyebrow" style="margin-bottom:1.1rem;">How every line is marked</p>
+    <dl class="marks">
+      <div><dt>Proved</dt><dd>Two independent records agree.</dd></div>
+        <div><dt>Likely</dt><dd>One good record, or strong circumstantial weight.</dd></div>
+        <div><dt>Family says</dt><dd>Handed down, and worth keeping — but not evidence.</dd></div>
+        <div><dt>Unsettled</dt><dd>Named as unsettled, with the record that would settle it.</dd></div>
+      </dl>
+    </section>
+
+    <section class="elsewhere">
+      <a href="mailto:hello@toldandtraced.co.uk">
+        <span>Email us</span><span class="where">hello@toldandtraced.co.uk</span>
+      </a>
+      <a href="https://www.instagram.com/toldandtraced/">
+        <span>Instagram</span><span class="where">@toldandtraced</span>
+      </a>
+      <a href="https://www.facebook.com/toldandtraced">
+        <span>Facebook</span><span class="where">Told &amp; Traced</span>
+      </a>
+    </section>
+
+    <details>
+      <summary>Privacy notice</summary>
+      <div class="notice">
+        <p>This privacy notice tells you what to expect us to do with your personal information. Told &amp; Traced is registered with the Information Commissioner's Office; our data protection registration number is <strong>C2014212</strong>.</p>
+
+      <h3>Contact details</h3>
+      <p>Email: hello@toldandtraced.co.uk · Telephone: 07904 969460</p>
+
+        <h3>What we collect, and why</h3>
+        <p>To research and produce your family history, and to deliver it, we collect and use: names and contact details; addresses; dates of birth; purchase and account history; payment details; photographs and recordings you give us; recordings and transcripts of interviews; and the names, dates, places and family relationships of living relatives, whether you supply them or we find them in public records. Where someone chooses to tell us — or where a public record shows it — this can include health information, religious or philosophical beliefs, political opinions, racial or ethnic origin, and information about criminal offences or alleged offences. Information of that kind carries additional protection because of its sensitive nature.</p>
+        <p>We also use names, contact details, addresses, payment details and purchase history to run customer accounts and honour our guarantee; name, contact and financial transaction information to comply with the law; and names, contact details, addresses, payment details, service history, account records and correspondence to deal with queries, complaints or claims.</p>
+
+      <h3>Our lawful bases</h3>
+      <p>For providing the service we rely on <em>contract</em> — we need the information to enter into or carry out our agreement with you — and on <em>legitimate interests</em> for the people involved who are not our client. Some of the people whose information we handle did not commission the work: living relatives named in the tree, and the interview subject whose recollections are recorded. A family history cannot be researched without holding information about them, and the work benefits them and their descendants by preserving an account that would otherwise be lost. We keep the impact proportionate: we record only what the history itself requires, we ask the interview subject for their agreement at the start of every recording, we publish nothing without their approval, and we delete a subject's recording on request regardless of what our client wants. Nobody is contacted for marketing on this basis, and nothing is sold or shared beyond the suppliers named below.</p>
+        <p>For customer accounts and guarantees we rely on contract; for legal requirements, legal obligation; and for queries, complaints or claims, both.</p>
+
+        <h3>Your rights</h3>
+        <p>Under UK data protection law you have the right of access, the right to rectification, the right to erasure, the right to restriction of processing, the right to object to processing, the right to data portability, and — where we rely on consent — the right to withdraw it. Which rights apply depends on the lawful basis. To make a request, contact us using the details above; we will respond without undue delay and in any event within one month.</p>
+
+        <h3>Where we get information from</h3>
+      <p>Directly from you; from your own relatives, who may supply names, dates, photographs and recollections about other members of the family; from the interview subject, recorded with their agreement; from councils and other public sector organisations; from publicly available sources; from genealogical record subscription services such as Ancestry and FindMyPast; and from public record offices and civil registration bodies, including the General Register Office for Northern Ireland and the Public Record Office of Northern Ireland.</p>
+
+      <h3>How long we keep it</h3>
+        <p>We keep your research file, recordings and transcripts for seven years from the date we deliver your finished work, so that we can answer questions about it and supply further copies. After that they are permanently deleted. You may ask us at any time to delete them sooner, or to hand over the complete file, and we will do so within 30 days. Where we have recorded an interview with someone other than you, that person may ask us to delete their recording at any time, and we will do so regardless of your wishes. Payment and accounting records are kept for six years from the end of the relevant tax year, as UK tax law requires.</p>
+
+        <h3>Who we share information with</h3>
+      <ul>
+        <li><strong>Stripe Payments Europe Limited</strong> — payment services, Republic of Ireland and United States. They take card payments and hold the payment record for each booking.</li>
+        <li><strong>Google Ireland Limited</strong> — business email and file storage, Republic of Ireland and United States. They provide our email and store client research files, documents and recordings.</li>
+        <li><strong>Mixam UK Limited</strong> — print production, United Kingdom. They print and bind the finished books, which contain the names, photographs and family details in your commissioned work.</li>
+          <li>Organisations we are legally obliged to share personal information with.</li>
+        </ul>
+
+        <h3>Sharing information outside the UK</h3>
+      <p>Where necessary our data processors may share personal information outside the UK, complying with the UK GDPR and making sure appropriate safeguards are in place. Google LLC (cloud email and file storage, United States) and Stripe, Inc. (payment services, United States) each receive information under Adequacy Regulations — the UK data bridge.</p>
+
+      <h3>How to complain</h3>
+      <p>If you have any concerns about our use of your personal information, complain to us first: hello@toldandtraced.co.uk, or 07904 969460. If you remain unhappy afterwards you can also complain to the Information Commissioner's Office, Wycliffe House, Water Lane, Wilmslow, Cheshire SK9 5AF — helpline 0303 123 1113, <a href="https://www.ico.org.uk/make-a-complaint">ico.org.uk/make-a-complaint</a>.</p>
+
+        <p>Last updated 23 August 2026.</p>
+      </div>
+    </details>
+
+    <footer class="colophon">
+      <span>Belfast · ICO registration C2014212</span>
+      <span>Told &amp; Traced is the trading name of John Britton.</span>
+  </footer>
+
+</div>
+  

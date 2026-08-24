@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How we work — Told & Traced</title>
+<meta name="description" content="Our policy on difficult findings, and exactly where AI sits in the work — published before you book, not after.">
+<link rel="icon" type="image/png" href="assets/favicon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+:root{
+  --oxblood:#6E2639; --green:#2F4739; --paper:#F7F3EC; --ink:#1C1A17;
+  --paper-deep:#EFE9DC; --rule:#DCD2BF; --soft:#5B5347;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"EB Garamond",Georgia,serif;font-size:19px;line-height:1.6;}
+h1,h2,h3{font-weight:400;line-height:1.2;margin:0 0 .5em}
+h2{font-size:30px;color:var(--oxblood)}
+h3{font-size:23px}
+p{margin:0 0 1em}
+a{color:var(--oxblood)}
+img{max-width:100%;height:auto}
+.wrap{max-width:880px;margin:0 auto;padding:0 24px}
+.small{font-size:16px;color:var(--soft)}
+.kicker{font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:var(--green);margin-bottom:14px}
+
+header.site{padding:56px 0 36px;text-align:center;border-bottom:1px solid var(--rule)}
+header.site img.lockup{width:min(420px,80%);display:block;margin:0 auto}
+nav.site{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;
+  padding:16px 0;border-bottom:1px solid var(--rule);font-size:16px;
+  letter-spacing:.14em;text-transform:uppercase}
+nav.site a{text-decoration:none;color:var(--ink)}
+nav.site a:hover,nav.site a[aria-current]{color:var(--oxblood)}
+
+section{padding:52px 0;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:none}
+
+.btn{display:inline-block;background:var(--oxblood);color:var(--paper);text-decoration:none;
+  padding:15px 34px;font-size:19px;letter-spacing:.06em;border-radius:2px}
+.btn:hover{background:#5A1E2F}
+.btn.ghost{background:transparent;color:var(--oxblood);border:1.5px solid var(--oxblood)}
+
+.marks{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin-top:26px}
+.mark{background:#FFFDF8;border:1px solid var(--rule);border-radius:3px;padding:20px}
+.mark b{display:block;letter-spacing:.14em;font-size:15px;color:var(--oxblood);margin-bottom:8px}
+.mark p{font-size:16.5px;margin:0;color:var(--soft)}
+
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:26px}
+.tier{background:#FFFDF8;border:1px solid var(--rule);border-radius:3px;padding:24px;display:flex;flex-direction:column}
+.tier .price{font-size:34px;color:var(--oxblood);margin:6px 0 12px}
+.tier p{font-size:16.5px;color:var(--soft)}
+.tier .foot{margin-top:auto;padding-top:10px;font-size:15px}
+
+.legal-callout{background:#FFFDF8;border:1px solid var(--rule);border-left:4px solid var(--oxblood);
+  border-radius:3px;padding:24px 28px;margin-top:8px}
+.legal-callout h3{margin-bottom:8px}
+.legal-callout p{font-size:17px;color:var(--soft);margin-bottom:10px}
+.legal-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+
+footer.site{padding:44px 0 60px;text-align:center}
+footer.site img{width:64px;opacity:.92}
+footer.site .lines{margin-top:16px;font-size:15.5px;color:var(--soft);line-height:1.9}
+footer.site a{color:var(--soft)}
+footer.site .legal a{color:var(--oxblood);text-decoration:none;margin:0 10px}
+
+article.legal h2{font-size:26px;margin-top:1.6em}
+article.legal h3{font-size:21px;color:var(--green);margin-top:1.4em}
+article.legal p{font-size:17.5px}
+article.legal .defs p{margin-bottom:.5em}
+.docmeta{font-size:16px;color:var(--soft);border:1px solid var(--rule);background:#FFFDF8;
+  border-radius:3px;padding:14px 18px;margin:18px 0 6px}
+blockquote{margin:0 0 1em;padding:2px 0 2px 20px;border-left:3px solid var(--rule);color:var(--soft)}
+.steps{counter-reset:s;margin:26px 0 0;padding:0;list-style:none}
+.steps li{counter-increment:s;position:relative;padding:0 0 26px 58px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:38px;height:38px;
+  border:1.5px solid var(--oxblood);border-radius:50%;display:flex;align-items:center;justify-content:center;
+  color:var(--oxblood);font-size:19px}
+.steps b{display:block;margin-bottom:4px}
+.steps p{font-size:16.5px;color:var(--soft);margin:0}
+@media (max-width:560px){body{font-size:17.5px} h2{font-size:25px}}
+</style>
+</head>
+<body>
+<header class="site">
+  <a href="index.html"><img class="lockup" src="assets/lockup-stacked-oxblood.png" alt="Told &amp; Traced — for the ones who come looking"></a>
+</header>
+<nav class="site"><a href="index.html">Home</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="policies.html" aria-current="page">How we work</a><a href="next-steps.html">After you book</a></nav>
+<main class="wrap">
+
+<article class="legal">
+<section style="border-bottom:none">
+<p class="kicker">How we work</p>
+<h2 style="font-size:34px">Our policies</h2>
+<p>Two things we would rather say before you book than after: what happens if the research finds
+something difficult, and exactly where technology sits in the work. Both are part of
+<a href="terms.html">our Terms and Conditions</a>.</p>
+
+<h2>When research finds something difficult</h2>
+<p>Family history is not always comfortable. Records disclose things families did not know: a child
+born before a marriage, a father who is not the father, a stay in an institution, a cause of death
+that was never spoken about, a sibling nobody mentioned.</p>
+<p>We have found these things. We expect to find them again. Here is exactly what we do.</p>
+<p><b>We tell you first, and privately.</b> If research turns up something of this kind, we stop, and we
+contact you alone, before it is written down anywhere. You hear it from us in a conversation, not on
+page nine of a finished book.</p>
+<p><b>You decide whether it goes in the book.</b> Some families want the full record. Some want it known
+but not printed. Some want it left alone. All three are legitimate and we will not argue with your choice.</p>
+<p><b>Nothing about a living person is written down without their consent.</b> If a finding concerns
+someone still living, that person decides, and they decide for themselves — not through a relative.</p>
+<p><b>The person whose story it is has the final say.</b> Where we are recording someone's life, they
+approve their own book. Not the person who commissioned it. If they want something out, it comes out,
+and we do not tell the person who paid what was removed, or that anything was.</p>
+<p><b>We will not speculate.</b> If the record does not support a conclusion, we say so and we say which
+document would settle it. We would rather hand you an honest gap than a comfortable guess. That is the
+whole method, and it does not get suspended because an answer would be more satisfying.</p>
+<p><b>If we cannot agree, we stop and refund.</b> If we reach a point where what you want written and
+what we are willing to write cannot be reconciled, we will say so plainly, end the work, and refund you
+for anything not yet done. No argument, no hard feelings.</p>
+<p><i>If you would rather set limits before we start — a branch not to research, a subject not to
+raise — tell us at the outset. It is a completely normal request and we will follow it exactly.</i></p>
+
+<h2>How we work, and where the technology sits</h2>
+<p>We use AI tools in this work, and we would rather tell you exactly how than leave you guessing.</p>
+<p><b>What the technology does.</b> It helps with first readings of difficult handwriting, pulls names
+and dates out of documents into working tables, organises hours of recorded conversation into themed
+chapters, and drafts historical background. It does the labour around the judgement.</p>
+<p><b>What it never does.</b> It never decides what is true. Every genealogical fact in anything we
+deliver has been checked by a person against the original record and given a grade. Nothing goes to you
+on the strength of a machine's say-so.</p>
+<p><b>Why we are this specific.</b> AI transcription fails hardest on exactly the words that matter most
+in family history — surnames, townland names, place names. A confident, fluent, wrong surname printed in
+an heirloom is the worst thing this business could produce. Our grading system exists precisely so that
+the difference between <i>proven</i> and <i>probable</i> survives all the way onto the page.</p>
+<p><b>Your family's words stay your family's.</b> Recordings and transcripts are used to make your book
+and for nothing else. They are not used to train anything.</p>
+<p>We work to the <a href="https://craigen.org/">Guiding Principles for Responsible AI in Genealogy</a>
+published by the Coalition for Responsible AI in Genealogy (CRAIGEN):
+<b>accuracy, disclosure, privacy, education and compliance</b>.</p>
+</section>
+</article>
+
+</main>
+<footer class="site">
+  <img src="assets/seal-oxblood-1024.png" alt="The Told &amp; Traced seal">
+  <div class="lines">
+    John Britton, trading as Told &amp; Traced · 1 Lagmore View Road, Belfast BT17 0FR<br>
+    <a href="mailto:hello@toldandtraced.co.uk">hello@toldandtraced.co.uk</a> · 07904 969460<br>
+    Registered with the Information Commissioner's Office — registration C2014212<br>
+    <span class="legal">
+      <a href="terms.html">Terms &amp; Conditions</a> ·
+      <a href="privacy.html">Privacy Notice</a> ·
+      <a href="policies.html">Our policies</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

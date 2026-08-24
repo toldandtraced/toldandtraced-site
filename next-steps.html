@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What happens after you book — Told & Traced</title>
+<meta name="description" content="The whole journey after booking: receipt, Family Sheet, GEDCOM, timescales, proof and approval.">
+<link rel="icon" type="image/png" href="assets/favicon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+:root{
+  --oxblood:#6E2639; --green:#2F4739; --paper:#F7F3EC; --ink:#1C1A17;
+  --paper-deep:#EFE9DC; --rule:#DCD2BF; --soft:#5B5347;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"EB Garamond",Georgia,serif;font-size:19px;line-height:1.6;}
+h1,h2,h3{font-weight:400;line-height:1.2;margin:0 0 .5em}
+h2{font-size:30px;color:var(--oxblood)}
+h3{font-size:23px}
+p{margin:0 0 1em}
+a{color:var(--oxblood)}
+img{max-width:100%;height:auto}
+.wrap{max-width:880px;margin:0 auto;padding:0 24px}
+.small{font-size:16px;color:var(--soft)}
+.kicker{font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:var(--green);margin-bottom:14px}
+
+header.site{padding:56px 0 36px;text-align:center;border-bottom:1px solid var(--rule)}
+header.site img.lockup{width:min(420px,80%);display:block;margin:0 auto}
+nav.site{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;
+  padding:16px 0;border-bottom:1px solid var(--rule);font-size:16px;
+  letter-spacing:.14em;text-transform:uppercase}
+nav.site a{text-decoration:none;color:var(--ink)}
+nav.site a:hover,nav.site a[aria-current]{color:var(--oxblood)}
+
+section{padding:52px 0;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:none}
+
+.btn{display:inline-block;background:var(--oxblood);color:var(--paper);text-decoration:none;
+  padding:15px 34px;font-size:19px;letter-spacing:.06em;border-radius:2px}
+.btn:hover{background:#5A1E2F}
+.btn.ghost{background:transparent;color:var(--oxblood);border:1.5px solid var(--oxblood)}
+
+.marks{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin-top:26px}
+.mark{background:#FFFDF8;border:1px solid var(--rule);border-radius:3px;padding:20px}
+.mark b{display:block;letter-spacing:.14em;font-size:15px;color:var(--oxblood);margin-bottom:8px}
+.mark p{font-size:16.5px;margin:0;color:var(--soft)}
+
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:26px}
+.tier{background:#FFFDF8;border:1px solid var(--rule);border-radius:3px;padding:24px;display:flex;flex-direction:column}
+.tier .price{font-size:34px;color:var(--oxblood);margin:6px 0 12px}
+.tier p{font-size:16.5px;color:var(--soft)}
+.tier .foot{margin-top:auto;padding-top:10px;font-size:15px}
+
+.legal-callout{background:#FFFDF8;border:1px solid var(--rule);border-left:4px solid var(--oxblood);
+  border-radius:3px;padding:24px 28px;margin-top:8px}
+.legal-callout h3{margin-bottom:8px}
+.legal-callout p{font-size:17px;color:var(--soft);margin-bottom:10px}
+.legal-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+
+footer.site{padding:44px 0 60px;text-align:center}
+footer.site img{width:64px;opacity:.92}
+footer.site .lines{margin-top:16px;font-size:15.5px;color:var(--soft);line-height:1.9}
+footer.site a{color:var(--soft)}
+footer.site .legal a{color:var(--oxblood);text-decoration:none;margin:0 10px}
+
+article.legal h2{font-size:26px;margin-top:1.6em}
+article.legal h3{font-size:21px;color:var(--green);margin-top:1.4em}
+article.legal p{font-size:17.5px}
+article.legal .defs p{margin-bottom:.5em}
+.docmeta{font-size:16px;color:var(--soft);border:1px solid var(--rule);background:#FFFDF8;
+  border-radius:3px;padding:14px 18px;margin:18px 0 6px}
+blockquote{margin:0 0 1em;padding:2px 0 2px 20px;border-left:3px solid var(--rule);color:var(--soft)}
+.steps{counter-reset:s;margin:26px 0 0;padding:0;list-style:none}
+.steps li{counter-increment:s;position:relative;padding:0 0 26px 58px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:38px;height:38px;
+  border:1.5px solid var(--oxblood);border-radius:50%;display:flex;align-items:center;justify-content:center;
+  color:var(--oxblood);font-size:19px}
+.steps b{display:block;margin-bottom:4px}
+.steps p{font-size:16.5px;color:var(--soft);margin:0}
+@media (max-width:560px){body{font-size:17.5px} h2{font-size:25px}}
+</style>
+</head>
+<body>
+<header class="site">
+  <a href="index.html"><img class="lockup" src="assets/lockup-stacked-oxblood.png" alt="Told &amp; Traced — for the ones who come looking"></a>
+</header>
+<nav class="site"><a href="index.html">Home</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="policies.html">How we work</a><a href="next-steps.html" aria-current="page">After you book</a></nav>
+<main class="wrap">
+
+<section style="border-bottom:none">
+<p class="kicker">After you book</p>
+<h2 style="font-size:34px">What happens next</h2>
+<p>Thank you — here is the whole journey, so nothing arrives as a surprise.</p>
+
+<ol class="steps">
+<li><b>Your receipt arrives straight away.</b>
+<p>Stripe emails it the moment payment goes through. If it hasn't landed inside ten minutes, check spam,
+then write to hello@toldandtraced.co.uk.</p></li>
+
+<li><b>We send you two things within one working day.</b>
+<p>The <i>Family Sheet</i> — one short form asking who the story is about, the names, dates, places and
+streets as far as you know them, and the thing your family has always said that nobody has ever checked.
+And your <i>Order Confirmation</i> — what you've bought, in writing, including your 14-day right to
+cancel and a tick-box that lets us start straight away if you'd like us to.</p></li>
+
+<li><b>If you have a tree, send it as a GEDCOM.</b>
+<p>On Ancestry: open your tree → <i>Tree Settings</i> → <i>Export tree</i> → download the file, and attach
+it to your reply. Every major tree site has an equivalent export. No tree? No problem — the Family Sheet
+alone is enough; we'll work from what the family knows.</p></li>
+
+<li><b>The work begins, and you know the target date.</b>
+<p>A Health-Check takes about two weeks from the day we have your tree and sheet. A Story runs to about
+six weeks; a Book to about eight, with the recording of each conversation delivered to the family within
+seven days of the call, whatever else is still in progress.</p></li>
+
+<li><b>You see it before it's finished.</b>
+<p>Stories and Books go to you as a proof for one round of corrections of fact — and where the book is
+about a living person, that person approves their own story before it is printed. Then it's printed,
+posted, and yours.</p></li>
+</ol>
+
+<p style="margin-top:30px" class="small">Change your mind at any point in the first 14 days and you can
+cancel without giving a reason — the details, and the small effect of asking us to start early, are in
+<a href="terms.html">the Terms and Conditions</a>, in plain English.</p>
+</section>
+
+</main>
+<footer class="site">
+  <img src="assets/seal-oxblood-1024.png" alt="The Told &amp; Traced seal">
+  <div class="lines">
+    John Britton, trading as Told &amp; Traced · 1 Lagmore View Road, Belfast BT17 0FR<br>
+    <a href="mailto:hello@toldandtraced.co.uk">hello@toldandtraced.co.uk</a> · 07904 969460<br>
+    Registered with the Information Commissioner's Office — registration C2014212<br>
+    <span class="legal">
+      <a href="terms.html">Terms &amp; Conditions</a> ·
+      <a href="privacy.html">Privacy Notice</a> ·
+      <a href="policies.html">Our policies</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

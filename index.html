@@ -3,8 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Told & Traced — family history, verified</title>
-<meta name="description" content="Family history researched from original records and told honestly — Belfast and beyond. Start with a £75 tree Health-Check.">
+<title>Told &amp; Traced — family history, researched and told</title>
+<meta name="description" content="Family history built from original Irish and Northern Irish records and told honestly — Belfast. From £20 for one household to a full family book.">
+<link rel="canonical" href="https://www.toldandtraced.co.uk/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Told &amp; Traced">
+<meta property="og:url" content="https://www.toldandtraced.co.uk/">
+<meta property="og:title" content="Told & Traced — family history, researched and told">
+<meta property="og:description" content="Family history built from original Irish and Northern Irish records and told honestly — Belfast. From £20 for one household to a full family book.">
+<meta property="og:image" content="https://www.toldandtraced.co.uk/assets/archive-high-street-1906.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.toldandtraced.co.uk/assets/archive-high-street-1906.jpg">
 <link rel="icon" type="image/png" href="assets/favicon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,6 +28,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);
   font-family:"EB Garamond",Georgia,serif;font-size:19px;line-height:1.6;}
 h1,h2,h3{font-weight:400;line-height:1.2;margin:0 0 .5em}
+h1{font-size:40px;color:var(--ink)}
 h2{font-size:30px;color:var(--oxblood)}
 h3{font-size:23px}
 p{margin:0 0 1em}
@@ -28,10 +38,10 @@ img{max-width:100%;height:auto}
 .small{font-size:16px;color:var(--soft)}
 .kicker{font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:var(--green);margin-bottom:14px}
 
-header.site{padding:56px 0 36px;text-align:center;border-bottom:1px solid var(--rule)}
-header.site img.lockup{width:min(420px,80%);display:block;margin:0 auto}
-nav.site{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;
-  padding:16px 0;border-bottom:1px solid var(--rule);font-size:16px;
+header.site{padding:48px 0 30px;text-align:center;border-bottom:1px solid var(--rule)}
+header.site img.lockup{width:min(380px,78%);display:block;margin:0 auto}
+nav.site{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;
+  padding:16px 0;border-bottom:1px solid var(--rule);font-size:15px;
   letter-spacing:.14em;text-transform:uppercase}
 nav.site a{text-decoration:none;color:var(--ink)}
 nav.site a:hover,nav.site a[aria-current]{color:var(--oxblood)}
@@ -43,113 +53,177 @@ section:last-of-type{border-bottom:none}
   padding:15px 34px;font-size:19px;letter-spacing:.06em;border-radius:2px}
 .btn:hover{background:#5A1E2F}
 .btn.ghost{background:transparent;color:var(--oxblood);border:1.5px solid var(--oxblood)}
+.btn.small{padding:11px 22px;font-size:17px}
 
 .marks{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin-top:26px}
 .mark{background:#FFFDF8;border:1px solid var(--rule);border-radius:3px;padding:20px}
 .mark b{display:block;letter-spacing:.14em;font-size:15px;color:var(--oxblood);margin-bottom:8px}
 .mark p{font-size:16.5px;margin:0;color:var(--soft)}
 
-.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:26px}
-.tier{background:#FFFDF8;border:1px solid var(--rule);border-radius:3px;padding:24px;display:flex;flex-direction:column}
-.tier .price{font-size:34px;color:var(--oxblood);margin:6px 0 12px}
-.tier p{font-size:16.5px;color:var(--soft)}
-.tier .foot{margin-top:auto;padding-top:10px;font-size:15px}
+/* the four rungs */
+.rungs{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:18px;margin-top:28px}
+.rung{background:#FFFDF8;border:1px solid var(--rule);border-radius:3px;padding:24px;display:flex;flex-direction:column}
+.rung h3{margin-bottom:2px}
+.rung .price{font-size:32px;color:var(--oxblood);margin:2px 0 12px}
+.rung p{font-size:16.5px;color:var(--soft)}
+.rung .foot{margin-top:auto;padding-top:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.rung .foot a{font-size:16px}
 
-.legal-callout{background:#FFFDF8;border:1px solid var(--rule);border-left:4px solid var(--oxblood);
-  border-radius:3px;padding:24px 28px;margin-top:8px}
-.legal-callout h3{margin-bottom:8px}
-.legal-callout p{font-size:17px;color:var(--soft);margin-bottom:10px}
-.legal-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+/* ladder strip on product pages */
+.ladder{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 26px;font-size:15.5px;letter-spacing:.06em}
+.ladder a,.ladder span{text-decoration:none;padding:7px 14px;border:1px solid var(--rule);border-radius:2px;color:var(--soft);background:#FFFDF8}
+.ladder span.here{border-color:var(--oxblood);color:var(--oxblood)}
+
+.pricehead{display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.pricehead .p{font-size:40px;color:var(--oxblood);white-space:nowrap}
+.hook{font-size:22px;font-style:italic;color:var(--soft);margin:0 0 26px}
+
+.arrives{background:#FFFDF8;border:1px solid var(--rule);border-left:4px solid var(--oxblood);
+  border-radius:3px;padding:26px 30px;margin:30px 0 24px}
+.arrives h3{margin-bottom:12px;color:var(--oxblood);font-size:19px;letter-spacing:.14em;text-transform:uppercase}
+.arrives ul{margin:0;padding-left:20px}
+.arrives li{margin-bottom:9px;font-size:17.5px;color:var(--ink)}
+
+figure{margin:30px 0}
+.plate img{width:100%;height:340px;object-fit:cover;object-position:center 40%}
+@media (max-width:560px){.plate img{height:210px}}
+figure img{border:1px solid var(--rule);border-radius:2px;display:block}
+figcaption{font-size:15.5px;color:var(--soft);margin-top:9px;font-style:italic}
+
+.specimens{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:28px}
+.spec{background:#FFFDF8;border:1px solid var(--rule);border-radius:3px;padding:18px;display:flex;flex-direction:column}
+.spec img{border:1px solid var(--rule);margin-bottom:14px;width:100%;height:210px;object-fit:cover;object-position:top center}
+.spec b{font-size:18px;display:block;margin-bottom:4px}
+.spec p{font-size:16px;color:var(--soft)}
+.spec .foot{margin-top:auto;padding-top:8px}
+
+blockquote.pull{margin:26px 0 0;padding:26px 30px;background:#FFFDF8;border:1px solid var(--rule);
+  border-left:4px solid var(--oxblood);border-radius:3px;font-size:20.5px;font-style:italic;line-height:1.55;color:var(--ink)}
+.callout{background:#FFFDF8;border:1px solid var(--rule);border-left:4px solid var(--green);
+  border-radius:3px;padding:22px 26px;margin:24px 0}
+.callout p:last-child{margin-bottom:0}
 
 footer.site{padding:44px 0 60px;text-align:center}
 footer.site img{width:64px;opacity:.92}
 footer.site .lines{margin-top:16px;font-size:15.5px;color:var(--soft);line-height:1.9}
 footer.site a{color:var(--soft)}
 footer.site .legal a{color:var(--oxblood);text-decoration:none;margin:0 10px}
-
-article.legal h2{font-size:26px;margin-top:1.6em}
-article.legal h3{font-size:21px;color:var(--green);margin-top:1.4em}
-article.legal p{font-size:17.5px}
-article.legal .defs p{margin-bottom:.5em}
-.docmeta{font-size:16px;color:var(--soft);border:1px solid var(--rule);background:#FFFDF8;
-  border-radius:3px;padding:14px 18px;margin:18px 0 6px}
-blockquote{margin:0 0 1em;padding:2px 0 2px 20px;border-left:3px solid var(--rule);color:var(--soft)}
-.steps{counter-reset:s;margin:26px 0 0;padding:0;list-style:none}
-.steps li{counter-increment:s;position:relative;padding:0 0 26px 58px}
-.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:38px;height:38px;
-  border:1.5px solid var(--oxblood);border-radius:50%;display:flex;align-items:center;justify-content:center;
-  color:var(--oxblood);font-size:19px}
-.steps b{display:block;margin-bottom:4px}
-.steps p{font-size:16.5px;color:var(--soft);margin:0}
-@media (max-width:560px){body{font-size:17.5px} h2{font-size:25px}}
+@media (max-width:560px){body{font-size:17.5px} h1{font-size:31px} h2{font-size:25px} .pricehead .p{font-size:33px}}
 </style>
 </head>
 <body>
 <header class="site">
   <a href="index.html"><img class="lockup" src="assets/lockup-stacked-oxblood.png" alt="Told &amp; Traced — for the ones who come looking"></a>
 </header>
-<nav class="site"><a href="index.html" aria-current="page">Home</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="policies.html">How we work</a><a href="next-steps.html">After you book</a></nav>
+<nav class="site"><a href="index.html" aria-current="page">Home</a><a href="index.html#offer">The offer</a><a href="index.html#specimens">What arrives</a><a href="policies.html">How we work</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav>
 <main class="wrap">
 
 <section>
   <p class="kicker">Family history, verified</p>
-  <h2>Your family's story, told from the records — and honest about what the records cannot prove.</h2>
-  <p>Told &amp; Traced researches family histories from original sources — census returns, civil registers,
-  church records, street directories — and writes them up so your family can actually read them.
-  Every claim carries a grade, and where the record runs out, we say so. We would rather hand you an
-  honest gap than a comfortable guess.</p>
-</section>
-
-<section id="healthcheck">
-  <h2>Start with a Health-Check — £75</h2>
-  <p>Already built a tree on Ancestry or elsewhere? Send it to us and we will test it.
-  Your direct line, four generations back: every parent-to-child link graded against the records,
-  quick fixes made where the record is found, and the three questions most worth chasing next —
-  in a six-page report, in plain English, inside two weeks.</p>
-  <p style="margin-top:22px">
-    <a class="btn" href="https://buy.stripe.com/3cIaEXdHK0cOgrD0OD8AE00">Book a Health-Check — £75</a>
-    &nbsp; <a class="btn ghost" href="next-steps.html">What happens after you book</a>
+  <h1>Your family's story, told from the records — and honest about what the records cannot prove.</h1>
+  <p>Told &amp; Traced builds family histories from original sources — census returns, civil registers, parish books,
+  street directories — and writes them up so your family can actually read them. Every claim carries a grade, and where
+  the record runs out, I say so. An honest gap is worth more than a comfortable guess, because you can do something with a gap.</p>
+  <p style="margin-top:24px">
+    <a class="btn" href="#offer">See the four ways in</a>
+    &nbsp; <a class="btn ghost" href="assets/told-and-traced-the-offer-menu.pdf">The full menu (PDF)</a>
   </p>
-  <p class="small" style="margin-top:14px">Payment is by card through Stripe. The £75 is the whole price —
-  no subscriptions, nothing extra. Larger commissions — a researched family story, or a recorded
-  life-story book — are quoted person to person: <a href="mailto:hello@toldandtraced.co.uk">write to us</a>.</p>
+  <figure class="plate" style="margin-bottom:0"><img src="assets/archive-high-street-1906.jpg" alt="High Street, Belfast, about 1906">
+  <figcaption>High Street, Belfast, about 1906 — somebody in this photograph is somebody's great-great-grandparent.
+  <span class="small">Robert French, National Library of Ireland — public domain.</span></figcaption></figure>
 </section>
 
-<section>
-  <h2>The four marks</h2>
-  <p>Everything we deliver grades every claim about your family. This is the whole method, on one line each:</p>
-  <div class="marks">
-    <div class="mark"><b>PROVED</b><p>A document says so. Cited, and read by a person — not inferred by software.</p></div>
-    <div class="mark"><b>LIKELY</b><p>The record points one way, but a document that would settle it has not been found.</p></div>
-    <div class="mark"><b>FAMILY SAYS</b><p>Remembered, or in the tree — not yet written down anywhere. Recorded as testimony, never repeated as fact.</p></div>
-    <div class="mark"><b>MY READING</b><p>An inference from the evidence, stated as exactly that.</p></div>
-  </div>
+<section id="offer">
+  <p class="kicker">The offer</p>
+  <h2>Four ways in, from one name to the whole family</h2>
+  <p>Start wherever you like. Every rung is a finished object in its own right — nothing is a teaser for the next thing,
+  and nothing arrives half-done.</p>
+  <div class="rungs">
+    <div class="rung">
+      <h3>The First Trace</h3>
+      <div class="price">£20</div>
+      <p>One ancestor in. The whole household they lived in comes back, graded and sourced, inside 72 hours.</p>
+      <div class="foot"><a class="btn small" href="first-trace.html">What you get →</a></div>
+    </div>
+    <div class="rung">
+      <h3>Four Generations Back</h3>
+      <div class="price">£145</div>
+      <p>Your direct line back to your great-great-grandparents, on one framable sheet, with the six-page report that proves it.</p>
+      <div class="foot"><a class="btn small" href="four-generations-back.html">What you get →</a></div>
+    </div>
+    <div class="rung">
+      <h3>The Story</h3>
+      <div class="price">£250</div>
+      <p>A single surname line traced as far back as the records honestly allow, and written as a piece of proper writing.</p>
+      <div class="foot"><a class="btn small" href="the-story.html">What you get →</a></div>
+    </div>
+    <div class="rung">
+      <h3>The Book</h3>
+      <div class="price">£795</div>
+      <p>Two recorded conversations, both parental lines traced, and the whole of it made into one volume with the audio kept.</p>
+      <div class="foot"><a class="btn small" href="the-book.html">What you get →</a></div>
+    </div></div>
+  <p class="small" style="margin-top:24px">Prefer it all on one page? <a href="assets/told-and-traced-the-offer-menu.pdf">Download the menu as a PDF</a> —
+  what each one is, what it costs, and exactly what arrives.</p>
 </section>
 
-<section id="terms">
-  <h2>The small print, in plain sight</h2>
-  <div class="legal-callout">
-    <h3>Before any money changes hands, you can read every word we work to.</h3>
-    <p>Our full Terms and Conditions — including your 14-day right to cancel, what happens if the person
-    whose story it is changes their mind, and who owns what when the work is done — are published here,
-    not sent after you have paid. Our privacy notice and our policies on difficult findings and on how
-    we use AI are alongside them.</p>
-    <div class="legal-links">
-      <a class="btn ghost" href="terms.html">Terms &amp; Conditions</a>
-      <a class="btn ghost" href="privacy.html">Privacy Notice</a>
-      <a class="btn ghost" href="policies.html">How we work</a>
+<section id="specimens">
+  <p class="kicker">Before you buy anything</p>
+  <h2>See exactly what arrives</h2>
+  <p>These are the real deliverables, built on a specimen family whose names are invented for illustration. Nothing here is
+  a mock-up of something that doesn't exist yet — download them, read every page, and decide afterwards.</p>
+  <div class="specimens">
+    <div class="spec">
+      <img loading="lazy" src="assets/specimen-first-trace.jpg" alt="A specimen First Trace page">
+      <b>The First Trace · £20</b>
+      <p>One page: a whole household on the night it was recorded, graded and sourced, with three named next records.</p>
+      <div class="foot"><a class="btn small ghost" href="assets/specimen-the-first-trace.pdf">Read the specimen (PDF)</a></div>
+    </div>
+    <div class="spec">
+      <img loading="lazy" src="assets/specimen-chart-detail.jpg" alt="Detail of a specimen Four Generations Back chart">
+      <b>Four Generations Back · £145</b>
+      <p>The framable chart of thirty-one ancestors, plus the six-page report that proves every link on it.</p>
+      <div class="foot"><a class="btn small ghost" href="assets/specimen-four-generations-back.pdf">Read the specimen (PDF)</a></div>
+    </div>
+    <div class="spec">
+      <img loading="lazy" src="assets/menu-page.jpg" alt="The Told &amp; Traced menu — four options on one page">
+      <b>The whole menu</b>
+      <p>All four options on one page — what each is, what it costs, and precisely what is handed over at the end.</p>
+      <div class="foot"><a class="btn small ghost" href="assets/told-and-traced-the-offer-menu.pdf">Download the menu (PDF)</a></div>
     </div>
   </div>
 </section>
 
 <section>
-  <h2>Who this is</h2>
-  <p>Told &amp; Traced is John Britton — a Belfast genealogist with over a decade of research behind
-  the method: Irish, British and Italian record sets, brick walls broken and honestly declared unbroken,
-  and a family archive of his own that taught him what surviving records can and cannot carry.</p>
-  <p class="small">Find us on Instagram and Facebook at <b>@toldandtraced</b>.</p>
+  <p class="kicker">The method</p>
+  <h2>The four marks</h2>
+  <p>Everything made here grades every claim about your family. This is the whole method, on one line each — and it is the
+  reason a fixed price can be an honest price.</p>
+  <div class="marks"><div class="mark"><b>PROVED</b><p>A document says so. Cited, and read by a person — not inferred by software.</p></div><div class="mark"><b>LIKELY</b><p>The record points one way, but the document that would settle it has not been found.</p></div><div class="mark"><b>FAMILY SAYS</b><p>Remembered, or in the tree, but not written down anywhere yet. Recorded as testimony, never repeated as fact.</p></div><div class="mark"><b>OPEN</b><p>No evidence either way, and I say so. This is the mark most researchers quietly leave out.</p></div></div>
 </section>
 
+<section id="terms">
+  <h2>The small print, in plain sight</h2>
+  <div class="arrives" style="border-left-color:var(--green)">
+    <h3 style="color:var(--green)">Before any money changes hands</h3>
+    <p style="margin-bottom:10px">The full Terms and Conditions — your 14-day right to cancel, what happens if the person whose story
+    it is changes their mind, and who owns what when the work is done — are published here, not sent after you have paid. The privacy
+    notice and the policies on difficult findings and on how AI is and isn't used are alongside them.</p>
+    <p style="margin-bottom:0">
+      <a class="btn small ghost" href="terms.html">Terms &amp; Conditions</a>
+      <a class="btn small ghost" href="privacy.html">Privacy Notice</a>
+      <a class="btn small ghost" href="policies.html">How we work</a>
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Who this is</h2>
+  <p>Told &amp; Traced is John Britton — a Belfast genealogist with over a decade of research behind the method: Irish, British
+  and Italian record sets, brick walls broken and honestly declared unbroken, and a family archive of his own that taught him
+  what surviving records can and cannot carry.</p>
+  <p class="small">Find Told &amp; Traced at <b>@toldandtraced</b>.</p>
+</section>
 </main>
 <footer class="site">
   <img src="assets/seal-oxblood-1024.png" alt="The Told &amp; Traced seal">

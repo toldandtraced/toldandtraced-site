@@ -2,215 +2,170 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Told &amp; Traced — family history, researched and told</title>
-<meta name="description" content="Family history built from original Irish and Northern Irish records and told honestly — Belfast. Your family's street from £45. One stubborn ancestor, £175.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Belfast Family History &amp; Genealogy | Told &amp; Traced</title>
+<meta name="description" content="Your family's Belfast story, traced from the 1901 and 1911 census, street directories and registers, and honest about what the records prove. From £30.">
 <link rel="canonical" href="https://www.toldandtraced.co.uk/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Told &amp; Traced">
+<meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://www.toldandtraced.co.uk/">
-<meta property="og:title" content="Told & Traced — family history, researched and told">
-<meta property="og:description" content="Family history built from original Irish and Northern Irish records and told honestly — Belfast. Your family's street from £45. One stubborn ancestor, £175.">
-<meta property="og:image" content="https://www.toldandtraced.co.uk/assets/archive-high-street-1906.jpg">
+<meta property="og:title" content="Told & Traced: give us a name and a street">
+<meta property="og:description" content="Your family's Belfast story, traced from the 1901 and 1911 census, street directories and registers, and honest about what the records prove. From £30.">
+<meta property="og:image" content="https://www.toldandtraced.co.uk/assets/og/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.toldandtraced.co.uk/assets/archive-high-street-1906.jpg">
-<link rel="icon" type="image/png" href="assets/favicon-512.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
-<style>
-:root{
-  --oxblood:#6E2639; --green:#2F4739; --paper:#F7F3EC; --ink:#1C1A17;
-  --paper-deep:#EFE9DC; --rule:#DCD2BF; --soft:#5B5347;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);
-  font-family:"EB Garamond",Georgia,serif;font-size:19px;line-height:1.6;}
-h1,h2,h3{font-weight:400;line-height:1.2;margin:0 0 .5em}
-h1{font-size:40px;color:var(--ink)}
-h2{font-size:30px;color:var(--oxblood)}
-h3{font-size:23px}
-p{margin:0 0 1em}
-a{color:var(--oxblood)}
-img{max-width:100%;height:auto}
-.wrap{max-width:880px;margin:0 auto;padding:0 24px}
-.small{font-size:16px;color:var(--soft)}
-.kicker{font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:var(--green);margin-bottom:14px}
-
-header.site{padding:48px 0 30px;text-align:center;border-bottom:1px solid var(--rule)}
-header.site img.lockup{width:min(380px,78%);display:block;margin:0 auto}
-nav.site{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;
-  padding:16px 0;border-bottom:1px solid var(--rule);font-size:15px;
-  letter-spacing:.14em;text-transform:uppercase}
-nav.site a{text-decoration:none;color:var(--ink)}
-nav.site a:hover,nav.site a[aria-current]{color:var(--oxblood)}
-
-section{padding:52px 0;border-bottom:1px solid var(--rule)}
-section:last-of-type{border-bottom:none}
-
-.btn{display:inline-block;background:var(--oxblood);color:var(--paper);text-decoration:none;
-  padding:15px 34px;font-size:19px;letter-spacing:.06em;border-radius:2px}
-.btn:hover{background:#5A1E2F}
-.btn.ghost{background:transparent;color:var(--oxblood);border:1.5px solid var(--oxblood)}
-.btn.small{padding:11px 22px;font-size:17px}
-
-.marks{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin-top:26px}
-.mark{background:#FFFDF8;border:1px solid var(--rule);border-radius:3px;padding:20px}
-.mark b{display:block;letter-spacing:.14em;font-size:15px;color:var(--oxblood);margin-bottom:8px}
-.mark p{font-size:16.5px;margin:0;color:var(--soft)}
-
-/* the four rungs */
-.rungs{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:18px;margin-top:28px}
-.rung{background:#FFFDF8;border:1px solid var(--rule);border-radius:3px;padding:24px;display:flex;flex-direction:column}
-.rung h3{margin-bottom:2px}
-.rung .price{font-size:32px;color:var(--oxblood);margin:2px 0 12px}
-.rung p{font-size:16.5px;color:var(--soft)}
-.rung .foot{margin-top:auto;padding-top:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.rung .foot a{font-size:16px}
-
-/* ladder strip on product pages */
-.ladder{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 26px;font-size:15.5px;letter-spacing:.06em}
-.ladder a,.ladder span{text-decoration:none;padding:7px 14px;border:1px solid var(--rule);border-radius:2px;color:var(--soft);background:#FFFDF8}
-.ladder span.here{border-color:var(--oxblood);color:var(--oxblood)}
-
-.pricehead{display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.pricehead .p{font-size:40px;color:var(--oxblood);white-space:nowrap}
-.hook{font-size:22px;font-style:italic;color:var(--soft);margin:0 0 26px}
-
-.arrives{background:#FFFDF8;border:1px solid var(--rule);border-left:4px solid var(--oxblood);
-  border-radius:3px;padding:26px 30px;margin:30px 0 24px}
-.arrives h3{margin-bottom:12px;color:var(--oxblood);font-size:19px;letter-spacing:.14em;text-transform:uppercase}
-.arrives ul{margin:0;padding-left:20px}
-.arrives li{margin-bottom:9px;font-size:17.5px;color:var(--ink)}
-
-figure{margin:30px 0}
-.plate img{width:100%;height:340px;object-fit:cover;object-position:center 40%}
-@media (max-width:560px){.plate img{height:210px}}
-figure img{border:1px solid var(--rule);border-radius:2px;display:block}
-figcaption{font-size:15.5px;color:var(--soft);margin-top:9px;font-style:italic}
-
-.specimens{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:28px}
-.spec{background:#FFFDF8;border:1px solid var(--rule);border-radius:3px;padding:18px;display:flex;flex-direction:column}
-.spec img{border:1px solid var(--rule);margin-bottom:14px;width:100%;height:210px;object-fit:cover;object-position:top center}
-.spec b{font-size:18px;display:block;margin-bottom:4px}
-.spec p{font-size:16px;color:var(--soft)}
-.spec .foot{margin-top:auto;padding-top:8px}
-
-blockquote.pull{margin:26px 0 0;padding:26px 30px;background:#FFFDF8;border:1px solid var(--rule);
-  border-left:4px solid var(--oxblood);border-radius:3px;font-size:20.5px;font-style:italic;line-height:1.55;color:var(--ink)}
-.callout{background:#FFFDF8;border:1px solid var(--rule);border-left:4px solid var(--green);
-  border-radius:3px;padding:22px 26px;margin:24px 0}
-.callout p:last-child{margin-bottom:0}
-
-footer.site{padding:44px 0 60px;text-align:center}
-footer.site img{width:64px;opacity:.92}
-footer.site .lines{margin-top:16px;font-size:15.5px;color:var(--soft);line-height:1.9}
-footer.site a{color:var(--soft)}
-footer.site .legal a{color:var(--oxblood);text-decoration:none;margin:0 10px}
-@media (max-width:560px){body{font-size:17.5px} h1{font-size:31px} h2{font-size:25px} .pricehead .p{font-size:33px}}
-</style>
+<meta name="theme-color" content="#16211A">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.v5a.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Told & Traced", "url": "https://www.toldandtraced.co.uk/", "logo": "https://www.toldandtraced.co.uk/assets/apple-touch-icon.png", "email": "hello@toldandtraced.co.uk", "slogan": "For the ones who come looking", "description": "Belfast family history from the original records: census returns, street directories and registers, every finding graded.", "areaServed": ["Belfast", "Northern Ireland", "Ireland", "United Kingdom", "United States", "Canada", "Australia"], "sameAs": ["https://www.instagram.com/toldandtraced/", "https://www.youtube.com/@toldandtraced"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Told & Traced", "url": "https://www.toldandtraced.co.uk/"}</script>
 </head>
 <body>
-<header class="site">
-  <a href="index.html"><img class="lockup" src="assets/lockup-stacked-oxblood.png" alt="Told &amp; Traced — for the ones who come looking"></a>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="ribbon" id="ribbon" hidden></div>
+<header class="site-head">
+ <div class="wrap">
+  <a class="brand" href="/" aria-label="Told &amp; Traced, home"><svg viewBox="0 0 140 164" aria-hidden="true" focusable="false"><path d="M26,146 L26,70 A44,44 0 0 1 114,70 L114,146 Z" fill="#6E2639"/><line x1="70" y1="26" x2="70" y2="146" stroke="#F7F3EC" stroke-width="8"/><line x1="26" y1="98" x2="114" y2="98" stroke="#F7F3EC" stroke-width="8"/><rect x="33" y="108" width="26" height="32" fill="#E8AE45"/><line x1="14" y1="152" x2="126" y2="152" stroke="#6E2639" stroke-width="7" stroke-linecap="round"/></svg><span>Told &amp; Traced</span></a>
+  <nav class="nav" aria-label="Main"><a href="/your-familys-street.html">The street print</a><a href="/brick-wall-help.html">Brick Wall Help</a><a href="/gift-voucher.html">Gift vouchers</a><a href="/what-can-we-find.html">Free checker</a><a href="/stories/">Stories</a><a class="btn" href="/your-familys-street.html#options">Order</a></nav>
+  <div class="head-mob"><a class="mob-order" href="/your-familys-street.html#options">Order</a>
+  <details class="menu"><summary>Menu</summary><div class="menu-panel"><a href="/your-familys-street.html">The street print</a><a href="/brick-wall-help.html">Brick Wall Help</a><a href="/gift-voucher.html">Gift vouchers</a><a href="/what-can-we-find.html">Free checker</a><a href="/stories/">Stories</a><a href="/policies.html">How we work</a></div></details></div>
+ </div>
 </header>
-<nav class="site"><a href="index.html" aria-current="page">Home</a><a href="index.html#offer">The offer</a><a href="gift-voucher.html">Gift voucher</a><a href="policies.html">How we work</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav>
-<main class="wrap">
+<main id="main">
 
-<section>
-  <p class="kicker">Family history, verified</p>
-  <h1>Your family's story, told from the records — and honest about what the records cannot prove.</h1>
-  <p>Told &amp; Traced builds family histories from original sources — census returns, civil registers, parish books,
-  street directories — and writes them up so your family can actually read them. Every claim carries a grade, and where
-  the record runs out, I say so. An honest gap is worth more than a comfortable guess, because you can do something with a gap.</p>
-  <p style="margin-top:24px">
-    <a class="btn" href="#offer">See the three ways in</a>
-    &nbsp; <a class="btn ghost" href="gift-voucher.html">Giving it as a present?</a>
-  </p>
-  <figure class="plate" style="margin-bottom:0"><img src="assets/archive-high-street-1906.jpg" alt="High Street, Belfast, about 1906">
-  <figcaption>High Street, Belfast, about 1906 — somebody in this photograph is somebody's great-great-grandparent.
-  <span class="small">Robert French, National Library of Ireland — public domain.</span></figcaption></figure>
-</section>
-
-<section id="offer">
-  <p class="kicker">The offer</p>
-  <h2>Three ways in</h2>
-  <p>Each one is a finished piece of work at a fixed price, with the delivery time stated before you pay.</p>
-  <div class="rungs">
-    <div class="rung">
-      <h3>Your Family's Street</h3>
-      <div class="price">£45</div>
-      <p>A surname, a street and a year. Your family comes back set among their neighbours, every household on the street, on one sheet made to be framed.</p>
-      <div class="foot"><a class="btn small" href="your-familys-street.html">What you get →</a></div>
-    </div>
-    <div class="rung">
-      <h3>Brick Wall Help</h3>
-      <div class="price">£175</div>
-      <p>For the person you've chased for years. Up to six hours of research on that one question, counted and shown to you, and the answer on day 14.</p>
-      <div class="foot"><a class="btn small" href="brick-wall-help.html">What you get →</a></div>
-    </div>
-    <div class="rung">
-      <h3>A Gift Voucher</h3>
-      <div class="price">from £45</div>
-      <p>A certificate by email to print or forward. They send me their own street or their own stubborn ancestor when they're ready.</p>
-      <div class="foot"><a class="btn small" href="gift-voucher.html">What you get →</a></div>
-    </div></div>
-  <p class="small" style="margin-top:24px">Want a written family story or a full book? Those are quoted one at a time, once we've done a first job together. <a href="mailto:hello@toldandtraced.co.uk">Ask</a>.</p>
-</section>
-
-<section id="specimens">
-  <p class="kicker">Before you buy anything</p>
-  <h2>See what arrives</h2>
-  <p>Sample street sheets, built from the 1901 census. Three Belfast streets, each in two of the styles you can choose from.</p>
-  <figure class="plate" style="margin-bottom:0"><img loading="lazy" src="assets/sample-street-prints.png" alt="Six sample Your Family's Street sheets">
-  <figcaption>Butler Street, Finlay Street and Durham Place, Belfast, 1901.</figcaption></figure>
-</section>
-
-<section>
-  <p class="kicker">The method</p>
-  <h2>The four marks</h2>
-  <p>Everything made here grades every claim about your family. This is the whole method, on one line each — and it is the
-  reason a fixed price can be an honest price.</p>
-  <div class="marks"><div class="mark"><b>PROVED</b><p>A document says so. Cited, and read by me before it reaches you. Never taken on a machine's say-so.</p></div><div class="mark"><b>LIKELY</b><p>The record points one way, but the document that would settle it has not been found.</p></div><div class="mark"><b>FAMILY SAYS</b><p>Remembered, or in the tree, but not written down anywhere yet. Recorded as testimony, never repeated as fact.</p></div><div class="mark"><b>OPEN</b><p>No evidence either way, and I say so. This is the mark most researchers quietly leave out.</p></div></div>
-</section>
-
-<section id="terms">
-  <h2>The small print, in plain sight</h2>
-  <div class="arrives" style="border-left-color:var(--green)">
-    <h3 style="color:var(--green)">Before any money changes hands</h3>
-    <p style="margin-bottom:10px">The full Terms and Conditions — your 14-day right to cancel, what happens if the person whose story
-    it is changes their mind, and who owns what when the work is done — are published here, not sent after you have paid. The privacy
-    notice and the policies on difficult findings and on how AI is and isn't used are alongside them.</p>
-    <p style="margin-bottom:10px">AI tools help with the searching and the drafting here. I read every record behind a PROVED mark myself, and I sign the work. The detail is in How we work.</p>
-    <p style="margin-bottom:0">
-      <a class="btn small ghost" href="terms.html">Terms &amp; Conditions</a>
-      <a class="btn small ghost" href="privacy.html">Privacy Notice</a>
-      <a class="btn small ghost" href="policies.html">How we work</a>
-    </p>
+<section class="deep hero">
+ <div class="plate" style="background-image:url(/assets/img/archive-high-street-1906-sm.jpg)"></div>
+ <div class="wrap">
+  <div>
+   <p class="eyebrow">Belfast and Irish family history &middot; from the original records</p>
+   <h1>Give us a name and a street. We&rsquo;ll show you who your people were.</h1>
+   <p class="lede">Every household on your family&rsquo;s street on census night, 1901 or 1911, with yours picked out, on one sheet to frame. <span class="num">£45</span>, by email inside five days.</p>
+   <div class="btns"><a class="btn " href="/your-familys-street.html">See the street print</a><a class="textlink" href="/brick-wall-help.html">Stuck on one ancestor? Brick Wall Help, £175</a></div>
+   <p class="hero-note" data-until="2026-12-24T00:00:00Z">Christmas: <a href="/gift-voucher.html">gift vouchers</a> by email within one working day. Order by Wed 23 Dec.</p>
   </div>
+  <figure>
+   <img src="/assets/samples/street-1a-sm.jpg" data-zoom="/assets/samples/street-1a.jpg" alt="Sample street sheet: Butler Street, Ardoyne, census night 1901, every door in a row" width="760" height="537" fetchpriority="high" tabindex="0">
+   <figcaption>Butler Street, Ardoyne, on census night 1901: 358 people in 68 houses, and the Skillens behind the door of No. 49. A real sample sheet.</figcaption>
+  </figure>
+ </div>
 </section>
+<div class="proof paper"><div class="wrap"><ul>
+ <li>Every record we rely on read by a person, not a machine</li><li>Fixed price, and a date given before you pay</li><li>Street sheet: full refund if your family isn&rsquo;t on it</li><li>Brick Wall Help: refund on day one if the records can&rsquo;t answer it</li>
+</ul></div></div>
 
-<section>
-  <h2>Who this is</h2>
-  <p>Told &amp; Traced is John Britton — a Belfast genealogist with over a decade of research behind the method: Irish, British
-  and Italian record sets, brick walls broken and honestly declared unbroken, and a family archive of his own that taught him
-  what surviving records can and cannot carry.</p>
-  <p class="small">Find Told &amp; Traced at <b>@toldandtraced</b>.</p>
-</section>
+<section class="paper" id="ways"><div class="wrap">
+ <div class="head"><p class="eyebrow">Three ways in</p><h2>Pick the question you want answered.</h2>
+ <p>Fixed prices. Everything by email, wherever you live.</p></div>
+ 
+<div class="cards">
+ <article class="card">
+  <a class="shot" href="/your-familys-street.html"><img src="/assets/samples/street-1a-sm.jpg" alt="A sample street sheet: Butler Street, 1901, every door in a row" loading="lazy" width="760" height="537"></a>
+  <div class="body"><span class="tag">Start here</span><h3>Your Family&rsquo;s Street</h3><p class="price num">£45</p>
+   <p>Every household on your family&rsquo;s street on census night, 1901 or 1911, your own people picked out, on one sheet made to be framed.</p>
+   <ul class="facts"><li>By email inside five days, A3 print-ready</li><li>The 1950s Belfast street too: <span class="num">£30</span>, or both <span class="num">£55</span></li><li>Family not on the street? Full refund</li></ul>
+   <div class="btns"><a class="btn " href="/your-familys-street.html">See the street print</a><a class="textlink" href="/gift-voucher.html">Give it as a gift</a></div></div>
+ </article>
+ <article class="card">
+  <a class="shot" href="/brick-wall-help.html"><img src="/assets/samples/brickwall-2-sm.jpg" alt="A sample Brick Wall Help closing note, page two, with graded findings" loading="lazy" width="620" height="877"></a>
+  <div class="body"><span class="tag">For the one you can&rsquo;t place</span><h3>Brick Wall Help</h3><p class="price num">£175</p>
+   <p>One ancestor you can&rsquo;t get past. Up to six research hours on them alone, counted and shown to you.</p>
+   <ul class="facts"><li>Your answer on day 14, not in months</li><li>Every finding marked, every reference given</li><li>Money back on day one if the records can&rsquo;t answer it</li></ul>
+   <div class="btns"><a class="btn " href="/brick-wall-help.html">See Brick Wall Help</a><a class="textlink" href="/gift-voucher.html">Give it as a gift</a></div></div>
+ </article>
+ <article class="card">
+  <a class="shot" href="/gift-voucher.html"><img src="/assets/samples/voucher-street-sm.jpg" alt="A sample gift certificate for Your Family's Street" loading="lazy" width="640" height="452"></a>
+  <div class="body"><span class="tag">No posting needed</span><h3>A Gift Voucher</h3><p class="price num">from £45</p>
+   <p>A certificate with their name on it, by email within one working day, to print or forward. They send us their street or their ancestor when they&rsquo;re ready.</p>
+   <ul class="facts"><li><span class="num">£45</span>, <span class="num">£55</span> or <span class="num">£175</span></li><li>Valid for 12 months</li><li data-until="2026-12-24T00:00:00Z">Christmas: order by <span class="num">Wed 23 Dec</span></li></ul>
+   <div class="btns"><a class="btn " href="/gift-voucher.html">Choose a voucher</a><a class="textlink" href="/gift-voucher.html#giftfinder">Help me choose</a></div></div>
+ </article>
+</div>
+</div></section>
+
+<section class="paper rule-top" id="reviews"><div class="wrap">
+ <div class="head"><p class="eyebrow">In their words</p><h2>Four years stuck in Sandy Row. Then a week.</h2></div>
+ <div class="reviews"><figure class="review"><blockquote><p>I’d spent over four years trying to figure out my family in Sandy Row. One relative was nowhere in the tree, though I had his Small Book and a photo. Then I found Told &amp; Traced on Instagram.</p><p>Within a week the story was coming together, knitting counties, countries, battles and family. I can’t thank you enough.</p></blockquote><figcaption>Bettie, Sandy Row History<span class="what">Brick Wall Help, November 2026</span></figcaption></figure><figure class="review"><blockquote><p>This is beautiful thanks! A bit emotional! &hellip; You’re doing great work.</p><p>It’s lovely to see everything pulled together so professionally and personally at the same time.</p></blockquote><figcaption>Séamus Ó Tuama, grandson of Belfast Celtic’s Paddy Bonnar<span class="what">We researched his grandfather free of charge for a tribute post on our Instagram. November 2026</span></figcaption></figure></div><p class="review-note">We started taking orders in autumn 2026. These are all the reviews we have been sent so far, quoted with permission; a cut is marked &hellip;. New ones go here as they come, and there is more on <a href="https://www.instagram.com/toldandtraced/">Instagram at @toldandtraced</a>.</p>
+</div></section>
+<section class="linen" id="samples"><div class="wrap">
+ <div class="head"><p class="eyebrow">Before you buy anything</p><h2>See exactly what arrives.</h2><p>Real pages from the work. The street sheets are real 1901 streets; the Brick Wall note uses an invented family, to keep a client&rsquo;s papers private.</p></div>
+ 
+<div class="tabs" role="tablist" aria-label="Samples">
+ <button role="tab" id="t-street" aria-controls="p-street" aria-selected="true">Street print</button>
+ <button role="tab" id="t-brick" aria-controls="p-brick" aria-selected="false" tabindex="-1">Brick Wall</button>
+ <button role="tab" id="t-gift" aria-controls="p-gift" aria-selected="false" tabindex="-1">Voucher</button>
+</div>
+<div class="panel" id="p-street" role="tabpanel" aria-labelledby="t-street"><div class="viewer" data-gallery>
+ <div><div class="stage"><img src="/assets/samples/street-1a-sm.jpg" data-zoom="/assets/samples/street-1a.jpg" alt="Sample street sheet: Butler Street, Belfast, 1901 census, The Terrace style" width="760" height="537" tabindex="0" role="button"></div><p class="hint-line"><span class="h-touch">Tap the sheet to read it full size</span><span class="h-mouse">Click the sheet to read it full size</span></p>
+ <div class="thumbs" role="group" aria-label="All six sample sheets"><button type="button" data-src="/assets/samples/street-1a-sm.jpg" data-full="/assets/samples/street-1a.jpg" data-w="760" data-h="537" data-alt="Sample street sheet: Butler Street, Belfast, 1901 census, The Terrace style" data-caption="Butler Street, Ardoyne, Belfast, census night 1901, in &lt;em&gt;The Terrace&lt;/em&gt; style: a row of doors, one dot for every person who slept behind it. The household picked out is the Skillen family at No. 49. A real sample sheet from the 1901 census." data-stats="&lt;div&gt;&lt;b&gt;358&lt;/b&gt;&lt;span&gt;people that night&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;68&lt;/b&gt;&lt;span&gt;houses&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;No. 49&lt;/b&gt;&lt;span&gt;the Skillens&lt;/span&gt;&lt;/div&gt;" data-street="1" data-style="a" aria-pressed="true" aria-label="Sample street sheet: Butler Street, Belfast, 1901 census, The Terrace style"><img src="/assets/samples/street-1a-sm.jpg" alt="" loading="lazy" width="760" height="537"></button><button type="button" data-src="/assets/samples/street-1b-sm.jpg" data-full="/assets/samples/street-1b.jpg" data-w="760" data-h="1074" data-alt="Sample street sheet: Butler Street, Belfast, 1901 census, Every Name style" data-caption="Butler Street, Ardoyne, Belfast, census night 1901, in &lt;em&gt;Every Name&lt;/em&gt; style: every name on the street set as one page of type, your family&#x27;s in colour. The household picked out is the Skillen family at No. 49. A real sample sheet from the 1901 census." data-stats="&lt;div&gt;&lt;b&gt;358&lt;/b&gt;&lt;span&gt;people that night&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;68&lt;/b&gt;&lt;span&gt;houses&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;No. 49&lt;/b&gt;&lt;span&gt;the Skillens&lt;/span&gt;&lt;/div&gt;" data-street="1" data-style="b" aria-pressed="false" aria-label="Sample street sheet: Butler Street, Belfast, 1901 census, Every Name style"><img src="/assets/samples/street-1b-sm.jpg" alt="" loading="lazy" width="760" height="1074"></button><button type="button" data-src="/assets/samples/street-2a-sm.jpg" data-full="/assets/samples/street-2a.jpg" data-w="760" data-h="537" data-alt="Sample street sheet: Finlay Street, Belfast, 1901 census, The Terrace style" data-caption="Finlay Street, Belfast, census night 1901, in &lt;em&gt;The Terrace&lt;/em&gt; style: a row of doors, one dot for every person who slept behind it. The household picked out is the Phillips family at No. 17. A real sample sheet from the 1901 census." data-stats="&lt;div&gt;&lt;b&gt;205&lt;/b&gt;&lt;span&gt;people that night&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;No. 17&lt;/b&gt;&lt;span&gt;the Phillipses&lt;/span&gt;&lt;/div&gt;" data-street="2" data-style="a" aria-pressed="false" aria-label="Sample street sheet: Finlay Street, Belfast, 1901 census, The Terrace style"><img src="/assets/samples/street-2a-sm.jpg" alt="" loading="lazy" width="760" height="537"></button><button type="button" data-src="/assets/samples/street-2b-sm.jpg" data-full="/assets/samples/street-2b.jpg" data-w="760" data-h="1074" data-alt="Sample street sheet: Finlay Street, Belfast, 1901 census, Every Name style" data-caption="Finlay Street, Belfast, census night 1901, in &lt;em&gt;Every Name&lt;/em&gt; style: every name on the street set as one page of type, your family&#x27;s in colour. The household picked out is the Phillips family at No. 17. A real sample sheet from the 1901 census." data-stats="&lt;div&gt;&lt;b&gt;205&lt;/b&gt;&lt;span&gt;people that night&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;No. 17&lt;/b&gt;&lt;span&gt;the Phillipses&lt;/span&gt;&lt;/div&gt;" data-street="2" data-style="b" aria-pressed="false" aria-label="Sample street sheet: Finlay Street, Belfast, 1901 census, Every Name style"><img src="/assets/samples/street-2b-sm.jpg" alt="" loading="lazy" width="760" height="1074"></button><button type="button" data-src="/assets/samples/street-3a-sm.jpg" data-full="/assets/samples/street-3a.jpg" data-w="760" data-h="537" data-alt="Sample street sheet: Durham Place, Belfast, 1901 census, The Terrace style" data-caption="Durham Place, Smithfield, Belfast, census night 1901, in &lt;em&gt;The Terrace&lt;/em&gt; style: a row of doors, one dot for every person who slept behind it. The household picked out is the Teague family at No. 13. A real sample sheet from the 1901 census." data-stats="&lt;div&gt;&lt;b&gt;53&lt;/b&gt;&lt;span&gt;people that night&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;No. 13&lt;/b&gt;&lt;span&gt;the Teagues&lt;/span&gt;&lt;/div&gt;" data-street="3" data-style="a" aria-pressed="false" aria-label="Sample street sheet: Durham Place, Belfast, 1901 census, The Terrace style"><img src="/assets/samples/street-3a-sm.jpg" alt="" loading="lazy" width="760" height="537"></button><button type="button" data-src="/assets/samples/street-3b-sm.jpg" data-full="/assets/samples/street-3b.jpg" data-w="760" data-h="1074" data-alt="Sample street sheet: Durham Place, Belfast, 1901 census, Every Name style" data-caption="Durham Place, Smithfield, Belfast, census night 1901, in &lt;em&gt;Every Name&lt;/em&gt; style: every name on the street set as one page of type, your family&#x27;s in colour. The household picked out is the Teague family at No. 13. A real sample sheet from the 1901 census." data-stats="&lt;div&gt;&lt;b&gt;53&lt;/b&gt;&lt;span&gt;people that night&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;No. 13&lt;/b&gt;&lt;span&gt;the Teagues&lt;/span&gt;&lt;/div&gt;" data-street="3" data-style="b" aria-pressed="false" aria-label="Sample street sheet: Durham Place, Belfast, 1901 census, Every Name style"><img src="/assets/samples/street-3b-sm.jpg" alt="" loading="lazy" width="760" height="1074"></button></div></div>
+ <div class="notes">
+  <p class="switch-label">Street</p><div class="switch"><button type="button" data-pick="street" data-val="1" aria-pressed="true">Butler Street</button><button type="button" data-pick="street" data-val="2" aria-pressed="false">Finlay Street</button><button type="button" data-pick="street" data-val="3" aria-pressed="false">Durham Place</button></div>
+  <p class="switch-label">Style</p><div class="switch"><button type="button" data-pick="style" data-val="a" aria-pressed="true">The Terrace</button><button type="button" data-pick="style" data-val="b" aria-pressed="false">Every Name</button></div>
+  <div class="bynum"><div><b>358</b><span>people that night</span></div><div><b>68</b><span>houses</span></div><div><b>No. 49</b><span>the Skillens</span></div></div>
+  <p data-cap>Butler Street, Ardoyne, Belfast, census night 1901, in <em>The Terrace</em> style: a row of doors, one dot for every person who slept behind it. The household picked out is the Skillen family at No. 49. A real sample sheet from the 1901 census.</p>
+  <p class="small">You choose the style when you order. The sheet is A3 (11.7 &times; 16.5 in), print-ready, and sent as a PDF by email inside five days.</p>
+ </div>
+</div></div>
+<div class="panel" id="p-brick" role="tabpanel" aria-labelledby="t-brick" hidden><div class="viewer"><div><div data-gallery><div class="stage"><img src="/assets/samples/brickwall-1-sm.jpg" data-zoom="/assets/samples/brickwall-1.jpg" alt="Sample Brick Wall Help closing note, page 1: the question and what comes back" width="620" height="877" tabindex="0" role="button" loading="lazy"></div><p class="hint-line"><span class="h-touch">Tap the page to read it full size</span><span class="h-mouse">Click the page to read it full size</span></p>
+<div class="thumbs" role="group" aria-label="Pages"><button type="button" data-src="/assets/samples/brickwall-1-sm.jpg" data-full="/assets/samples/brickwall-1.jpg" data-w="620" data-h="877" data-alt="Sample Brick Wall Help closing note, page 1: the question and what comes back" data-caption="A made-up family, laid out exactly as a real closing note: every name, date and reference is invented for illustration." aria-pressed="true" aria-label="Page 1"><img src="/assets/samples/brickwall-1-sm.jpg" alt="" loading="lazy" width="620" height="877"></button><button type="button" data-src="/assets/samples/brickwall-2-sm.jpg" data-full="/assets/samples/brickwall-2.jpg" data-w="620" data-h="877" data-alt="Sample Brick Wall Help closing note, page 2: the three Robert McAlisters compared and graded" data-caption="A made-up family, laid out exactly as a real closing note: every name, date and reference is invented for illustration." aria-pressed="false" aria-label="Page 2"><img src="/assets/samples/brickwall-2-sm.jpg" alt="" loading="lazy" width="620" height="877"></button></div><p data-cap class="small" style="margin-top:.8rem">A made-up family, laid out exactly as a real closing note: every name, date and reference is invented for illustration.</p><p class="small"><a href="/assets/samples/told-and-traced-brick-wall-help-sample.pdf">Download the whole sample as a PDF</a></p></div></div>
+ <div class="notes"><h3>Which Robert McAlister?</h3><p>Three men of the same name in one family. The closing note sets them side by side, gives each register entry line by line with the reference to order the certificate, and marks every finding.</p>
+ <p>Then it says, in one line, which one is yours, and lists the next three records worth getting.</p><p><a class="btn ghost" href="/brick-wall-help.html">See Brick Wall Help</a></p></div></div></div>
+<div class="panel" id="p-gift" role="tabpanel" aria-labelledby="t-gift" hidden><div class="viewer"><div><div data-gallery><div class="stage"><img src="/assets/samples/voucher-street-sm.jpg" data-zoom="/assets/samples/voucher-street.jpg" alt="Sample gift certificate: Your Family&#x27;s Street" width="640" height="452" tabindex="0" role="button" loading="lazy"></div><p class="hint-line"><span class="h-touch">Tap the page to read it full size</span><span class="h-mouse">Click the page to read it full size</span></p>
+<div class="thumbs" role="group" aria-label="Pages"><button type="button" data-src="/assets/samples/voucher-street-sm.jpg" data-full="/assets/samples/voucher-street.jpg" data-w="640" data-h="452" data-alt="Sample gift certificate: Your Family&#x27;s Street" data-caption="The certificate as it arrives by email, with their name and your message on it. Print it at home or forward it." aria-pressed="true" aria-label="Certificate 1"><img src="/assets/samples/voucher-street-sm.jpg" alt="" loading="lazy" width="640" height="452"></button><button type="button" data-src="/assets/samples/voucher-brickwall-sm.jpg" data-full="/assets/samples/voucher-brickwall.jpg" data-w="640" data-h="452" data-alt="Sample gift certificate: Brick Wall Help" data-caption="The certificate as it arrives by email, with their name and your message on it. Print it at home or forward it." aria-pressed="false" aria-label="Certificate 2"><img src="/assets/samples/voucher-brickwall-sm.jpg" alt="" loading="lazy" width="640" height="452"></button></div><p data-cap class="small" style="margin-top:.8rem">The certificate as it arrives by email, with their name and your message on it. Print it at home or forward it.</p></div></div>
+ <div class="notes"><h3>To Mum. From 1901.</h3><p>The hard part of giving family history is that you don&rsquo;t know their details, and asking spoils the surprise. The voucher solves that: they open it on the day and send us their street or their ancestor when they&rsquo;re ready.</p>
+ <p><a class="btn ghost" href="/gift-voucher.html">Choose a voucher</a></p></div></div></div>
+</div></section>
+
+
+<section class="paper rule-top"><div class="wrap"><div class="head"><p class="eyebrow">The method</p><h2>Four marks. Nothing passed off as fact.</h2><p>Every claim we hand you carries one of four marks, so you always know which parts are proved and which are not. It is also what lets us work to a fixed price honestly: we tell you exactly how sure we are, instead of digging forever.</p></div><div class="marks"><div><span class="mark proved">PROVED</span><p>A document says so. Cited, and the record itself read by a person before it reaches you. Never taken on a machine’s say-so.</p></div><div><span class="mark ">LIKELY</span><p>The records point one way, but the document that would settle it has not been found yet.</p></div><div><span class="mark ">FAMILY SAYS</span><p>Remembered, or in the tree, but not written down anywhere we can find. Kept as testimony, never repeated as fact.</p></div><div><span class="mark ">OPEN</span><p>No evidence either way, and we say so. It is the mark most research quietly leaves out.</p></div></div></div></section>
+
+<section class="deep"><div class="wrap">
+ <div class="head"><p class="eyebrow">Free to use</p><h2>Not sure where to start?</h2><p>Two quick tools. Three questions each, no email needed, and nothing you type leaves your screen.</p></div>
+ <div class="tools">
+  <div class="tool-card"><h3>What can we find?</h3><p>Tell us roughly where and when your people lived, and what you already know. See which records survive for them, and where we would start.</p><a class="btn " href="/what-can-we-find.html">Try the checker</a></div>
+  <div class="tool-card"><h3>The gift finder</h3><p>Buying for someone else? Three taps tells you which voucher suits them, and your budget.</p><a class="btn ghost" href="/gift-voucher.html#giftfinder">Find the right gift</a></div>
+ </div>
+</div></section>
+
+
+<section class="linen"><div class="wrap">
+ <div class="head"><p class="eyebrow">Stories and guides</p><h2>Belfast, street by street.</h2><p>Free to read: the places our families came from, and how to look for your own people there.</p></div>
+ <div class="story-cards"><a class="story-card" href="/stories/belfast-census-1901-1911.html"><div class="img"><img src="/assets/img/archive-census-1911-sm.jpg" alt="" loading="lazy" width="720" height="435"></div><p class="eyebrow" style="margin-bottom:.4rem">A guide</p><h3>How to find your family in the 1901 and 1911 census</h3><p>The 1901 and 1911 census of Ireland are free, online and full of Belfast, and this is how to find your family in them, and what to do when they will not come up.</p></a><a class="story-card" href="/stories/pound-loney.html"><div class="img"><img src="/assets/img/belfast-1885-sm.jpg" alt="" loading="lazy" width="720" height="594"></div><p class="eyebrow" style="margin-bottom:.4rem">West Belfast</p><h3>The Pound Loney: a lane, its streets, and Divis</h3><p>Before it was a district it was a lane, and on census night 1901 Pound Street held a pig dealer, a grocer with seven boarders and a woman born about 1810.</p></a><a class="story-card" href="/stories/ardoyne-damask-village.html"><div class="img"><img src="/assets/img/weaver-window-sm.jpg" alt="" loading="lazy" width="720" height="533"></div><p class="eyebrow" style="margin-bottom:.4rem">North Belfast</p><h3>Ardoyne before the streets: the damask village</h3><p>Before Ardoyne was a district of north Belfast it was a village of damask weavers, and on census night 1901 the old village was still on the form under its own name.</p></a></div>
+ <p style="margin-top:2rem"><a href="/stories/">All stories and guides</a></p>
+</div></section>
+
+<section class="paper"><div class="wrap"><div class="head"><p class="eyebrow">Questions</p><h2>What people ask before ordering.</h2></div><div class="faq"><details><summary>What do I need to know to order?</summary><div class="a"><p>For the street print, a surname, a street or townland, and a year, 1901 or 1911. That is the whole intake, and you give it at checkout. For Brick Wall Help, the person&rsquo;s name, roughly when and where, and whatever you already have. We send a one-page sheet for it the day you book.</p></div></details><details><summary>The street has gone, or been renamed. Can you still find it?</summary><div class="a"><p>Very often, yes. Many Belfast streets have been knocked down since, but the census is filed under the old names. If you&rsquo;re not sure of the name, <a href="mailto:hello@toldandtraced.co.uk">email us before you order</a> and we&rsquo;ll check.</p></div></details><details><summary>What if you can&rsquo;t find them?</summary><div class="a"><p>If we can&rsquo;t find your family on the street you named, you get your money back. For Brick Wall Help, if we can see on day one that the records can&rsquo;t answer your question, we tell you and refund you in full.</p></div></details><details><summary>Do you use AI?</summary><div class="a"><p>Yes, for searching indexes and drafting, and we say so. Every record behind a PROVED mark is read by a person, and every piece of work is checked and signed off by a person before it reaches you. <a href="/policies.html">How we work</a> has the detail.</p></div></details><details><summary>I don&rsquo;t live in the UK. Does that matter?</summary><div class="a"><p>Not at all. Everything arrives by email as a PDF, so it reaches you wherever you are. Prices are in pounds. In most countries Stripe can show the amount in your own currency at checkout (its rate includes a small conversion fee), or you can choose to pay in pounds.</p></div></details><details><summary>Can I get the street sheet printed?</summary><div class="a"><p>It comes as a print-ready A3 PDF (11.7 &times; 16.5 inches; it prints well at 11 &times; 17), made to be framed. Any print shop can print it on good paper, wherever you live.</p></div></details><details><summary>Who is behind Told &amp; Traced?</summary><div class="a"><p>A Belfast genealogist with more than a decade of research in the Irish, British and Italian records, working under the business name so the work speaks first. The legal details are at the foot of every page.</p></div></details></div></div></section>
+<section class="deep final"><div class="wrap"><svg viewBox="0 0 140 164" aria-hidden="true" focusable="false"><path d="M26,146 L26,70 A44,44 0 0 1 114,70 L114,146 Z" fill="#A5304B"/><line x1="70" y1="26" x2="70" y2="146" stroke="#F7F3EC" stroke-width="8"/><line x1="26" y1="98" x2="114" y2="98" stroke="#F7F3EC" stroke-width="8"/><rect x="33" y="108" width="26" height="32" fill="#E8AE45"/><line x1="14" y1="152" x2="126" y2="152" stroke="#E8AE45" stroke-width="7" stroke-linecap="round"/></svg>
+<h2>For the ones who come looking.</h2><p class="lede center measure">Give us a name and a street. We&rsquo;ll show you who your people were.</p>
+<div class="btns"><a class="btn " href="/your-familys-street.html">Your Family&rsquo;s Street, £45</a><a class="btn ghost" href="/brick-wall-help.html">Brick Wall Help, £175</a><a class="btn ghost" href="/gift-voucher.html">Gift vouchers</a></div></div></section>
+
 </main>
-<footer class="site">
-  <img src="assets/seal-oxblood-1024.png" alt="The Told &amp; Traced seal">
-  <div class="lines">
-    John Britton, trading as Told &amp; Traced<br>
-    <a href="mailto:hello@toldandtraced.co.uk">hello@toldandtraced.co.uk</a><br>
-    Registered with the Information Commissioner's Office — registration C2014212<br>
-    <span class="legal">
-      <a href="terms.html">Terms &amp; Conditions</a> ·
-      <a href="privacy.html">Privacy Notice</a> ·
-      <a href="policies.html">Our policies</a>
-    </span>
+<footer class="site-foot">
+ <div class="wrap">
+  <div class="foot-grid">
+   <div><p class="foot-brand">Told &amp; Traced</p>
+    <p class="small">Belfast family history from the original records, every finding marked for how sure we are.</p>
+    <p class="small"><a href="https://www.instagram.com/toldandtraced/">Instagram</a> &middot; <a href="https://www.youtube.com/@toldandtraced">YouTube</a></p></div>
+   <div><h2 class="foot-h">Order</h2><ul><li><a href="/your-familys-street.html">Your Family’s Street</a></li><li><a href="/brick-wall-help.html">Brick Wall Help</a></li><li><a href="/gift-voucher.html">Gift vouchers</a></li></ul></div>
+   <div><h2 class="foot-h">Free</h2><ul><li><a href="/what-can-we-find.html">What can we find?</a></li><li><a href="/gift-voucher.html#giftfinder">Gift finder</a></li><li><a href="/stories/">Stories and guides</a></li><li><a href="https://www.instagram.com/toldandtraced/">Instagram</a></li></ul></div>
+   <div><h2 class="foot-h">The small print</h2><ul><li><a href="/policies.html">How we work</a></li><li><a href="/terms.html">Terms</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/next-steps.html">After you order</a></li></ul></div>
   </div>
+  <div class="foot-legal">
+   <p>Told &amp; Traced is the trading name of John Britton, a sole trader. Belfast, Northern Ireland. <a href="mailto:hello@toldandtraced.co.uk">hello@toldandtraced.co.uk</a></p>
+   <p>Prices shown are the full price, with nothing added at checkout. Payments are taken by Stripe. Registered with the Information Commissioner&rsquo;s Office, registration C2014212. This site sets no cookies and runs no trackers.</p>
+  </div>
+ </div>
 </footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Sample, full size">
+ <div class="lb-bar"><p></p><button type="button">Close</button></div>
+ <div class="lb-scroll"><img alt=""></div>
+</div>
+
+<script src="/assets/site.v5a.js" defer></script>
 </body>
 </html>

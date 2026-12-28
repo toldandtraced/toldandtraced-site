@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Told &amp; Traced: start here</title>
-<meta name="description" content="Belfast family history from the original records. Your family's street £45, Brick Wall Help £175, gift vouchers from £45.">
+<meta name="description" content="Belfast family history from the original records. Your family's street on one sheet, Brick Wall Help £175, gift vouchers from £45.">
 <meta name="robots" content="noindex">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Told &amp; Traced">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://toldandtraced.co.uk/start/">
 <meta property="og:title" content="Told &amp; Traced: start here">
-<meta property="og:description" content="Belfast family history from the original records. Your family's street £45, Brick Wall Help £175, gift vouchers from £45.">
+<meta property="og:description" content="Belfast family history from the original records. Your family's street on one sheet, Brick Wall Help £175, gift vouchers from £45.">
 <meta property="og:image" content="https://toldandtraced.co.uk/assets/og/home.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -42,7 +42,7 @@
 <p>We&rsquo;ll show you who your people were.</p>
 <div style="display:grid;gap:.8rem;margin-top:1.8rem">
 <span data-until="2026-12-24T00:00:00Z"><a class="btn block" href="/gift-voucher.html">Christmas gift voucher &middot; by email, order by 23 Dec</a></span>
-<a class="btn block ghost" href="/your-familys-street.html">Your Family&rsquo;s Street &middot; £45</a>
+<a class="btn block ghost" href="/your-familys-street.html">Your Family&rsquo;s Street &middot; <span data-sale>£25</span></a>
 <span data-from="2026-12-24T00:00:00Z" hidden><a class="btn block ghost" href="/gift-voucher.html">Gift vouchers &middot; from £45</a></span>
 <a class="btn block ghost" href="/brick-wall-help.html">Brick Wall Help &middot; £175</a>
 <a class="btn block ghost" href="/what-can-we-find.html">Free: what can we find?</a>
@@ -73,5 +73,10 @@
 </div>
 
 <script src="/assets/site.v5a.js" defer></script>
+<script>/* after-Christmas sale: back to £45 from Tue 5 Jan 2027, 00:00 */
+if(Date.now()>=Date.UTC(2027,0,5)){(function(d){var o="28EaEXdHKgbMejvbth8AE09",n="cNieVddHKcZA0sFeFt8AE0h";
+d.querySelectorAll("[data-sale]").forEach(function(e){e.textContent="£45"});d.querySelectorAll("[data-saleonly]").forEach(function(e){e.hidden=true;e.style.display="none"});
+d.querySelectorAll('a[href*="'+n+'"]').forEach(function(a){a.href=a.href.replace(n,o)});
+d.querySelectorAll('[data-link*="'+n+'"]').forEach(function(i){i.setAttribute("data-link",i.getAttribute("data-link").replace(n,o));i.setAttribute("data-cta","Order the census street, £45");i.setAttribute("data-amount","£45")});})(document)}</script>
 </body>
 </html>

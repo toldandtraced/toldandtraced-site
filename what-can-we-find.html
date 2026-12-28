@@ -53,7 +53,7 @@
  <p><a href="/stories/belfast-census-1901-1911.html">How to find your family in the 1901 and 1911 census in Belfast</a></p></div></section>
 <section class="deep final"><div class="wrap"><svg viewBox="0 0 140 164" aria-hidden="true" focusable="false"><path d="M26,146 L26,70 A44,44 0 0 1 114,70 L114,146 Z" fill="#A5304B"/><line x1="70" y1="26" x2="70" y2="146" stroke="#F7F3EC" stroke-width="8"/><line x1="26" y1="98" x2="114" y2="98" stroke="#F7F3EC" stroke-width="8"/><rect x="33" y="108" width="26" height="32" fill="#E8AE45"/><line x1="14" y1="152" x2="126" y2="152" stroke="#E8AE45" stroke-width="7" stroke-linecap="round"/></svg>
 <h2>For the ones who come looking.</h2><p class="lede center measure">Give us a name and a street. We&rsquo;ll show you who your people were.</p>
-<div class="btns"><a class="btn " href="/your-familys-street.html">Your Family&rsquo;s Street, £45</a><a class="btn ghost" href="/brick-wall-help.html">Brick Wall Help, £175</a><a class="btn ghost" href="/gift-voucher.html">Gift vouchers</a></div></div></section>
+<div class="btns"><a class="btn " href="/your-familys-street.html">Your Family&rsquo;s Street, <span data-sale>£25</span></a><a class="btn ghost" href="/brick-wall-help.html">Brick Wall Help, £175</a><a class="btn ghost" href="/gift-voucher.html">Gift vouchers</a></div></div></section>
 
 </main>
 <footer class="site-foot">
@@ -79,5 +79,10 @@
 </div>
 <script>window.TT_LINKS={"v45": "https://buy.stripe.com/4gM14ngTWaRsb7japd8AE0b", "v55": "https://buy.stripe.com/28E5kD8nq4t4ejv68X8AE0c", "v175": "https://buy.stripe.com/eVqfZhfPScZA6R340P8AE0d"};</script><script src="/assets/tools.v5a.js"></script>
 <script src="/assets/site.v5a.js" defer></script>
+<script>/* after-Christmas sale: back to £45 from Tue 5 Jan 2027, 00:00 */
+if(Date.now()>=Date.UTC(2027,0,5)){(function(d){var o="28EaEXdHKgbMejvbth8AE09",n="cNieVddHKcZA0sFeFt8AE0h";
+d.querySelectorAll("[data-sale]").forEach(function(e){e.textContent="£45"});d.querySelectorAll("[data-saleonly]").forEach(function(e){e.hidden=true;e.style.display="none"});
+d.querySelectorAll('a[href*="'+n+'"]').forEach(function(a){a.href=a.href.replace(n,o)});
+d.querySelectorAll('[data-link*="'+n+'"]').forEach(function(i){i.setAttribute("data-link",i.getAttribute("data-link").replace(n,o));i.setAttribute("data-cta","Order the census street, £45");i.setAttribute("data-amount","£45")});})(document)}</script>
 </body>
 </html>
